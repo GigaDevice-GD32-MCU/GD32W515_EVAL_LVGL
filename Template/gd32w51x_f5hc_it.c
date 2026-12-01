@@ -33,6 +33,7 @@ OF SUCH DAMAGE.
 */
 
 #include "gd32w51x_f5hc_it.h"
+#include "main.h"
 #include "systick.h"
 #include "lvgl.h"
 
@@ -71,7 +72,7 @@ void HardFault_Handler(void)
 void MemManage_Handler(void)
 {
     /* if Memory Manage exception occurs, go to infinite loop */
-    while(1) {
+    while(1){
     }
 }
 
@@ -84,7 +85,7 @@ void MemManage_Handler(void)
 void BusFault_Handler(void)
 {
     /* if Bus Fault exception occurs, go to infinite loop */
-    while(1) {
+    while(1){
     }
 }
 
@@ -97,7 +98,7 @@ void BusFault_Handler(void)
 void UsageFault_Handler(void)
 {
     /* if Usage Fault exception occurs, go to infinite loop */
-    while(1) {
+    while(1){
     }
 }
 
@@ -160,8 +161,7 @@ void FPU_IRQHandler(void)
     \retval     none
 */
 void SysTick_Handler(void)
-{   
-    lv_tick_inc(1U);
+{
+    lv_tick_inc(1);
     delay_decrement();
- 
 }

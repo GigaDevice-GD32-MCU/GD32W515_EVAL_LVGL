@@ -42,13 +42,14 @@ OF SUCH DAMAGE.
 
 #include "lvgl.h"
 #include "lv_port_disp.h"
-#include "lv_widgets_slideshow.h"
 #include "lv_demos.h"
 
 
 
+
+
 /*!
-    \brief      
+    \brief      toggle the led every 500ms
     \param[in]  none
     \param[out] none
     \retval     none
@@ -65,7 +66,6 @@ int main(void)
     lv_demo_widgets();
     lv_demo_widgets_start_slideshow();
    
-
     while(1){
         lv_timer_handler_run_in_period(5);
     }
